@@ -1,12 +1,16 @@
-<h1>Live SOC and SIEM Logging/querying</h1>
+<h3>Live SOC and SIEM Logging/querying<h3>
 
+- - -
 
-
-<h3>Description</h3>
-<b>In this video, we set up a basic home SOC in Azure from scratch. Using a free Azure subscription, we walk through creating a virtual machine (VM), opening it to the internet as a honeypot, and forwarding logs to a central repository. We then integrate Microsoft Sentinel to analyze real-world attack data.
+<h4>Description</h4>
+In this lab, I set up a basic home SOC in Azure from scratch. Using a free Azure subscription, I discuss creating a virtual machine (VM), opening it to the internet as a honeypot, and forwarding logs to a central repository. Then, I show how to integrate these logs to Microsoft Sentinel to analyze real-world attack data.
 </b>
 <br />
 <br />
+<p align="center">
+<img src="________" height="85%" width="85%" alt="Live SOC Project Visual Map"/>
+</p>
+<h3>Description</h3>
 The script is used in this demo where I setup Azure Sentinel (SIEM) and connect it to a live virtual machine acting as a honey pot.
 We will observe live attacks (RDP Brute Force) from all around the world. I will use a custom PowerShell script to
 look up the attackers Geolocation information and plot it on an Azure Sentinel Map!
