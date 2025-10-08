@@ -1,11 +1,9 @@
-<h1>Failed RDP to IP Geolocation Information</h1>
+<h1>Live SOC and SIEM Logging/querying</h1>
 
 
- ### [YouTube Demonstration (@16:20)](https://youtu.be/RoZeVbbZ0o0?t=980)
 
-
-<h2>Description</h2>
-<b>The Powershell script in this repository is responsible for parsing out Windows Event Log information for failed RDP attacks and using a third party API to collect geographic information about the attackers location.
+<h3>Description</h3>
+<b>In this video, we set up a basic home SOC in Azure from scratch. Using a free Azure subscription, we walk through creating a virtual machine (VM), opening it to the internet as a honeypot, and forwarding logs to a central repository. We then integrate Microsoft Sentinel to analyze real-world attack data.
 </b>
 <br />
 <br />
