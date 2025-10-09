@@ -16,7 +16,7 @@ Using your free Azure account, create a resource group. (This will be where the 
 <br />
 <br />
 <p align="center">
-<img width="640" height="287" alt="Resource Group Azure" src="https://github.com/user-attachments/assets/686c8976-1219-40b0-99d8-bd63ace4cf83" />
+<img width="750" height="350" alt="Resource Group Azure" src="https://github.com/user-attachments/assets/686c8976-1219-40b0-99d8-bd63ace4cf83"/>
 </p>
 
 <h4>Configure the Network Security Group (NSG)</h4>
@@ -25,7 +25,7 @@ Open the Network Security Group. Set ALL Inbound traffic to "Allow Any". (WARNIN
 <br />
 <br />
 <p align="center">
-<img width="1146" height="365" alt="1)DANGER_NSG_Config" src="https://github.com/user-attachments/assets/bff4538f-11ac-47eb-8092-2686dc645a43" />
+<img width="1000" height="365" alt="1)DANGER_NSG_Config" src="https://github.com/user-attachments/assets/bff4538f-11ac-47eb-8092-2686dc645a43" />
 </p>
 
 <h4>Diabling Windows VM Firewall</h4>
@@ -34,7 +34,7 @@ Windows, by default, has a host-based firewall called "Windows Defender Firewall
 <br />
 <br />
 <p align="center">
-<img width="1044" height="781" alt="2)Win10_VM_wf msc" src="https://github.com/user-attachments/assets/9c61478d-3c4f-4fef-8b24-61e8c47793fd" />
+<img width="950" height="781" alt="2)Win10_VM_wf msc" src="https://github.com/user-attachments/assets/9c61478d-3c4f-4fef-8b24-61e8c47793fd" />
 </p>
 
 <h4>Windows VM Event Viewer</h4>
