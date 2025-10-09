@@ -8,7 +8,7 @@ In this lab, I set up a basic home SOC in Azure from scratch. Using a free Azure
 <br />
 <br />
 <p align="center">
-<img src="https://i.imgur.com/c7ytdeg.png" height="80%" width="80%" alt="Live SOC Project Visual Map"/>
+<img src="https://i.imgur.com/c7ytdeg.png" height="85%" width="85%" alt="Live SOC Project Visual Map"/>
 </p>
 
 <h4>Azure Resource Group and VM</h4>
@@ -28,8 +28,8 @@ Open the Network Security Group. Set ALL Inbound traffic to "Allow Any". (WARNIN
 <img src="https://i.imgur.com/c7ytdeg.png" height="80%" width="80%" alt="Live SOC Project Visual Map"/>
 </p>
 
-<h4>Introduction</h4>
-In this lab, I set up a basic home SOC in Azure from scratch. Using a free Azure subscription, I discuss creating a virtual machine (VM), opening it to the internet as a honeypot, and forwarding logs to a central repository. Then, I show how to integrate these logs to Microsoft Sentinel to analyze real-world attack data.
+<h4>Diabling Windows VM Firewall</h4>
+Windows, by default, has a host-based firewall called "Windows Defender Firewall". In addition to allowing all traffic to get through the VM's NSG, we also have to disable the host-based firewall that Windows inherently provides. To locate the Windows firewall, type "wf.msc" in the search bar. "wf" is short for Windows Firewall, and ".msc" is a file extension that Microsoft Management Console (MMC) snap-in file 
 </b>
 <br />
 <br />
